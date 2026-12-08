@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Staj deneyimi: Brisa Bridgestone Sabancı (otomasyon), Social Office (dijital), Locomar (teknoloji), Bi' Tıkla Sigorta (bilgi teknolojileri), DenizBank (finans)">
+<defs>
+<radialGradient id="jr-bg" cx="0.6" cy="0.6" r="0.9">
+<stop offset="0" stop-color="#1a1238"/><stop offset="0.6" stop-color="#0b0a1a"/><stop offset="1" stop-color="#05040c"/></radialGradient>
+<linearGradient id="jr-bar" x1="0" x2="1"><stop offset="0" stop-color="#DD0031"/><stop offset="0.5" stop-color="#512BD4"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+<linearGradient id="jr-tg" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#C4B5FD"/><stop offset="1" stop-color="#9BE7FF"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="7s" repeatCount="indefinite"/></linearGradient>
+<clipPath id="jr-frame"><rect width="1200" height="460" rx="22"/></clipPath>
+<linearGradient id="jr-path" x1="0" x2="1"><stop offset="0" stop-color="#E4002B"/><stop offset="0.5" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+<radialGradient id="jr-glow"><stop offset="0" stop-color="#fff" stop-opacity="0.9"/><stop offset="0.4" stop-color="#22D3EE" stop-opacity="0.5"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#jr-frame)">
+<rect width="1200" height="460" fill="url(#jr-bg)"/>
+<circle cx="684.4" cy="290.8" r="1.0" fill="#fff" opacity="0.32"><animate attributeName="opacity" values="0.32;0.81;0.32" dur="4.2s" begin="-2.2s" repeatCount="indefinite"/></circle>
+<circle cx="1175.1" cy="416.4" r="1.6" fill="#fff" opacity="0.27"><animate attributeName="opacity" values="0.27;0.79;0.27" dur="3.6s" begin="-1.0s" repeatCount="indefinite"/></circle>
+<circle cx="807.5" cy="32.6" r="1.3" fill="#fff" opacity="0.22"><animate attributeName="opacity" values="0.22;0.62;0.22" dur="3.6s" begin="-2.2s" repeatCount="indefinite"/></circle>
+<circle cx="883" cy="196" r="1.0" fill="#fff" opacity="0.24"><animate attributeName="opacity" values="0.24;0.87;0.24" dur="5.7s" begin="-0.7s" repeatCount="indefinite"/></circle>
+<circle cx="67.2" cy="450.8" r="1.0" fill="#fff" opacity="0.35"><animate attributeName="opacity" values="0.35;0.63;0.35" dur="6.0s" begin="-2.2s" repeatCount="indefinite"/></circle>
+<circle cx="784.2" cy="354" r="1.6" fill="#fff" opacity="0.10"><animate attributeName="opacity" values="0.10;0.81;0.10" dur="3.5s" begin="-1.1s" repeatCount="indefinite"/></circle>
+<circle cx="473.1" cy="85.3" r="0.6" fill="#fff" opacity="0.19"><animate attributeName="opacity" values="0.19;0.85;0.19" dur="5.6s" begin="-3.8s" repeatCount="indefinite"/></circle>
+<circle cx="1022.5" cy="29.1" r="0.6" fill="#fff" opacity="0.18"><animate attributeName="opacity" values="0.18;0.62;0.18" dur="2.9s" begin="-0.8s" repeatCount="indefinite"/></circle>
+<circle cx="243.5" cy="88.7" r="1.3" fill="#fff" opacity="0.22"><animate attributeName="opacity" values="0.22;0.74;0.22" dur="4.1s" begin="-2.2s" repeatCount="indefinite"/></circle>
+<circle cx="942.2" cy="141.7" r="0.6" fill="#fff" opacity="0.19"><animate attributeName="opacity" values="0.19;0.90;0.19" dur="2.5s" begin="-0.9s" repeatCount="indefinite"/></circle>
+<circle cx="801.1" cy="112.1" r="1.6" fill="#fff" opacity="0.28"><animate attributeName="opacity" values="0.28;0.95;0.28" dur="4.7s" begin="-4.0s" repeatCount="indefinite"/></circle>
+<circle cx="1035.9" cy="418.5" r="1.6" fill="#fff" opacity="0.27"><animate attributeName="opacity" values="0.27;0.95;0.27" dur="4.2s" begin="-3.9s" repeatCount="indefinite"/></circle>
+<circle cx="338.1" cy="128.7" r="1.6" fill="#fff" opacity="0.22"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="3.9s" begin="-3.0s" repeatCount="indefinite"/></circle>
+<circle cx="465.4" cy="349.2" r="1.0" fill="#fff" opacity="0.18"><animate attributeName="opacity" values="0.18;0.64;0.18" dur="5.3s" begin="-1.0s" repeatCount="indefinite"/></circle>
+<circle cx="854" cy="286.1" r="1.0" fill="#fff" opacity="0.14"><animate attributeName="opacity" values="0.14;0.89;0.14" dur="5.7s" begin="-2.0s" repeatCount="indefinite"/></circle>
+<circle cx="513.7" cy="428.2" r="1.0" fill="#fff" opacity="0.32"><animate attributeName="opacity" values="0.32;0.90;0.32" dur="5.7s" begin="-3.4s" repeatCount="indefinite"/></circle>
+<circle cx="613.7" cy="391.1" r="0.6" fill="#fff" opacity="0.12"><animate attributeName="opacity" values="0.12;0.71;0.12" dur="3.3s" begin="-1.9s" repeatCount="indefinite"/></circle>
+<circle cx="687.6" cy="91.4" r="0.8" fill="#fff" opacity="0.25"><animate attributeName="opacity" values="0.25;0.63;0.25" dur="3.2s" begin="-2.2s" repeatCount="indefinite"/></circle>
+<circle cx="13.2" cy="200" r="1.6" fill="#fff" opacity="0.10"><animate attributeName="opacity" values="0.10;0.98;0.10" dur="4.9s" begin="-2.0s" repeatCount="indefinite"/></circle>
+<circle cx="1099.9" cy="374.4" r="0.8" fill="#fff" opacity="0.30"><animate attributeName="opacity" values="0.30;0.84;0.30" dur="4.1s" begin="-0.9s" repeatCount="indefinite"/></circle>
+<circle cx="667.8" cy="310.9" r="1.0" fill="#fff" opacity="0.30"><animate attributeName="opacity" values="0.30;0.90;0.30" dur="3.8s" begin="-3.3s" repeatCount="indefinite"/></circle>
+<circle cx="1161.7" cy="347.2" r="0.6" fill="#fff" opacity="0.22"><animate attributeName="opacity" values="0.22;0.72;0.22" dur="5.3s" begin="-1.7s" repeatCount="indefinite"/></circle>
+<circle cx="629.8" cy="330.7" r="0.6" fill="#fff" opacity="0.22"><animate attributeName="opacity" values="0.22;0.78;0.22" dur="3.7s" begin="-0.7s" repeatCount="indefinite"/></circle>
+<circle cx="98.5" cy="93.4" r="0.8" fill="#fff" opacity="0.14"><animate attributeName="opacity" values="0.14;0.81;0.14" dur="3.4s" begin="-0.5s" repeatCount="indefinite"/></circle>
+<circle cx="577.5" cy="213.4" r="1.0" fill="#fff" opacity="0.16"><animate attributeName="opacity" values="0.16;0.61;0.16" dur="4.7s" begin="-0.4s" repeatCount="indefinite"/></circle>
+<circle cx="404.6" cy="166.2" r="1.0" fill="#fff" opacity="0.25"><animate attributeName="opacity" values="0.25;0.93;0.25" dur="3.3s" begin="-1.7s" repeatCount="indefinite"/></circle>
+<circle cx="719" cy="263.4" r="1.0" fill="#fff" opacity="0.11"><animate attributeName="opacity" values="0.11;0.66;0.11" dur="3.3s" begin="-3.2s" repeatCount="indefinite"/></circle>
+<circle cx="414.9" cy="53.9" r="0.8" fill="#fff" opacity="0.34"><animate attributeName="opacity" values="0.34;0.73;0.34" dur="4.8s" begin="-3.9s" repeatCount="indefinite"/></circle>
+<circle cx="49.6" cy="109.3" r="0.8" fill="#fff" opacity="0.30"><animate attributeName="opacity" values="0.30;0.75;0.30" dur="4.3s" begin="-3.8s" repeatCount="indefinite"/></circle>
+<circle cx="93.1" cy="286.8" r="0.8" fill="#fff" opacity="0.32"><animate attributeName="opacity" values="0.32;0.93;0.32" dur="5.2s" begin="-4.5s" repeatCount="indefinite"/></circle>
+<circle cx="850" cy="129.6" r="1.3" fill="#fff" opacity="0.26"><animate attributeName="opacity" values="0.26;0.69;0.26" dur="5.7s" begin="-3.8s" repeatCount="indefinite"/></circle>
+<circle cx="1141" cy="368.5" r="1.3" fill="#fff" opacity="0.34"><animate attributeName="opacity" values="0.34;0.75;0.34" dur="4.7s" begin="-2.1s" repeatCount="indefinite"/></circle>
+<circle cx="335.8" cy="379.6" r="0.6" fill="#fff" opacity="0.20"><animate attributeName="opacity" values="0.20;0.79;0.20" dur="3.1s" begin="-0.5s" repeatCount="indefinite"/></circle>
+<circle cx="509.4" cy="348.7" r="0.6" fill="#fff" opacity="0.34"><animate attributeName="opacity" values="0.34;0.77;0.34" dur="5.3s" begin="-0.8s" repeatCount="indefinite"/></circle>
+<circle cx="1099.7" cy="230.3" r="1.3" fill="#fff" opacity="0.32"><animate attributeName="opacity" values="0.32;0.81;0.32" dur="6.0s" begin="-2.3s" repeatCount="indefinite"/></circle>
+<circle cx="704.3" cy="363.6" r="1.3" fill="#fff" opacity="0.23"><animate attributeName="opacity" values="0.23;0.72;0.23" dur="4.2s" begin="-2.3s" repeatCount="indefinite"/></circle>
+<circle cx="652.4" cy="130.2" r="1.3" fill="#fff" opacity="0.27"><animate attributeName="opacity" values="0.27;0.77;0.27" dur="5.7s" begin="-0.1s" repeatCount="indefinite"/></circle>
+<circle cx="202.8" cy="222.4" r="0.6" fill="#fff" opacity="0.32"><animate attributeName="opacity" values="0.32;0.92;0.32" dur="5.8s" begin="-1.1s" repeatCount="indefinite"/></circle>
+<circle cx="540.5" cy="378.7" r="0.8" fill="#fff" opacity="0.21"><animate attributeName="opacity" values="0.21;0.80;0.21" dur="3.4s" begin="-1.2s" repeatCount="indefinite"/></circle>
+<circle cx="829.3" cy="90.8" r="1.3" fill="#fff" opacity="0.24"><animate attributeName="opacity" values="0.24;0.71;0.24" dur="3.6s" begin="-3.0s" repeatCount="indefinite"/></circle>
+<circle cx="780.1" cy="285.7" r="1.6" fill="#fff" opacity="0.26"><animate attributeName="opacity" values="0.26;0.74;0.26" dur="3.6s" begin="-1.1s" repeatCount="indefinite"/></circle>
+<circle cx="137.6" cy="362.8" r="0.8" fill="#fff" opacity="0.28"><animate attributeName="opacity" values="0.28;0.62;0.28" dur="2.6s" begin="-1.1s" repeatCount="indefinite"/></circle>
+<circle cx="379.9" cy="415.3" r="1.3" fill="#fff" opacity="0.27"><animate attributeName="opacity" values="0.27;0.92;0.27" dur="5.4s" begin="-1.9s" repeatCount="indefinite"/></circle>
+<circle cx="1153.6" cy="274" r="1.6" fill="#fff" opacity="0.28"><animate attributeName="opacity" values="0.28;0.87;0.28" dur="4.4s" begin="-1.1s" repeatCount="indefinite"/></circle>
+<circle cx="1186" cy="36.2" r="1.3" fill="#fff" opacity="0.28"><animate attributeName="opacity" values="0.28;0.76;0.28" dur="4.6s" begin="-0.7s" repeatCount="indefinite"/></circle>
+<circle cx="369.1" cy="330" r="1.3" fill="#fff" opacity="0.19"><animate attributeName="opacity" values="0.19;0.72;0.19" dur="5.3s" begin="-1.6s" repeatCount="indefinite"/></circle>
+<path d="M150 240C262.5 240 262.5 290 375 290C487.5 290 487.5 240 600 240C712.5 240 712.5 290 825 290C937.5 290 937.5 240 1050 240" fill="none" stroke="#512BD4" stroke-width="16" stroke-opacity="0.18" stroke-linecap="round"/>
+<path d="M150 240C262.5 240 262.5 290 375 290C487.5 290 487.5 240 600 240C712.5 240 712.5 290 825 290C937.5 290 937.5 240 1050 240" fill="none" stroke="url(#jr-path)" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 10"><animate attributeName="stroke-dashoffset" values="0;-40" dur="1.2s" repeatCount="indefinite"/></path>
+<g transform="translate(150 240)">
+<ellipse rx="22" ry="8" cy="2" fill="none" stroke="#E4002B" stroke-width="2" opacity="0">
+<animate attributeName="rx" values="22;70;70" keyTimes="0;0.18;1" dur="10s" begin="0.00s" repeatCount="indefinite"/>
+<animate attributeName="ry" values="8;24;24" keyTimes="0;0.18;1" dur="10s" begin="0.00s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0;0" keyTimes="0;0.18;1" dur="10s" begin="0.00s" repeatCount="indefinite"/></ellipse>
+<g transform="translate(0 -6)"><polygon points="-32.0,0 0,15.0 0,29.0 -32.0,14" fill="#cd0027"/><polygon points="0,15.0 32.0,0 32.0,14 0,29.0" fill="#720016"/><polygon points="0,-15.0 32.0,0 0,15.0 -32.0,0" fill="#eb4060" stroke="#fff" stroke-opacity="0.35"/></g>
+<g transform="translate(0 -62)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.6s" begin="-0.0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+<circle r="27" fill="#0b0a1a" stroke="#E4002B" stroke-width="2"/>
+<circle r="27" fill="#E4002B" opacity="0.12"/>
+<g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="6s" repeatCount="indefinite"/><rect x="-3" y="-15" width="6" height="7" rx="1" fill="#e8264b" transform="rotate(0)"/><rect x="-3" y="-15" width="6" height="7" rx="1" fill="#e8264b" transform="rotate(45)"/><rect x="-3" y="-15" width="6" height="7" rx="1" fill="#e8264b" transform="rotate(90)"/><rect x="-3" y="-15" width="6" height="7" rx="1" fill="#e8264b" transform="rotate(135)"/><rect x="-3" y="-15" width="6" height="7" rx="1" fill="#e8264b" transform="rotate(180)"/><rect x="-3" y="-15" width="6" height="7" rx="1" fill="#e8264b" transform="rotate(225)"/><rect x="-3" y="-15" width="6" height="7" rx="1" fill="#e8264b" transform="rotate(270)"/><rect x="-3" y="-15" width="6" height="7" rx="1" fill="#e8264b" transform="rotate(315)"/><circle r="10" fill="#e8264b"/><circle r="4" fill="#0b0a1a"/></g>
+<line x1="0" y1="27" x2="0" y2="44" stroke="#E4002B" stroke-width="1.5" stroke-dasharray="2 3"/></g></g>
+<text y="56" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Brisa</text>
+<text y="74" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">Bridgestone Sabancı</text>
+<text y="94" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#ec4c6b">otomasyon</text>
+</g>
+<g transform="translate(375 290)">
+<ellipse rx="22" ry="8" cy="2" fill="none" stroke="#1DA1F2" stroke-width="2" opacity="0">
+<animate attributeName="rx" values="22;70;70" keyTimes="0;0.18;1" dur="10s" begin="2.50s" repeatCount="indefinite"/>
+<animate attributeName="ry" values="8;24;24" keyTimes="0;0.18;1" dur="10s" begin="2.50s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0;0" keyTimes="0;0.18;1" dur="10s" begin="2.50s" repeatCount="indefinite"/></ellipse>
+<g transform="translate(0 -6)"><polygon points="-32.0,0 0,15.0 0,29.0 -32.0,14" fill="#1a91da"/><polygon points="0,15.0 32.0,0 32.0,14 0,29.0" fill="#0e5079"/><polygon points="0,-15.0 32.0,0 0,15.0 -32.0,0" fill="#56b8f5" stroke="#fff" stroke-opacity="0.35"/></g>
+<g transform="translate(0 -62)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.6s" begin="-0.7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+<circle r="27" fill="#0b0a1a" stroke="#1DA1F2" stroke-width="2"/>
+<circle r="27" fill="#1DA1F2" opacity="0.12"/>
+<line x1="-10" y1="8" x2="10" y2="8" stroke="#3faff4" stroke-width="2"/><line x1="10" y1="8" x2="0" y2="-10" stroke="#3faff4" stroke-width="2"/><line x1="0" y1="-10" x2="-10" y2="8" stroke="#3faff4" stroke-width="2"/><circle cx="-10" cy="8" r="4.5" fill="#3faff4"><animate attributeName="r" values="4;6;4" dur="1.8s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="10" cy="8" r="4.5" fill="#3faff4"><animate attributeName="r" values="4;6;4" dur="1.8s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="0" cy="-10" r="4.5" fill="#3faff4"><animate attributeName="r" values="4;6;4" dur="1.8s" begin="1.2s" repeatCount="indefinite"/></circle>
+<line x1="0" y1="27" x2="0" y2="44" stroke="#1DA1F2" stroke-width="1.5" stroke-dasharray="2 3"/></g></g>
+<text y="56" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Social Office</text>
+
+<text y="76" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#61bdf6">dijital</text>
+</g>
+<g transform="translate(600 240)">
+<ellipse rx="22" ry="8" cy="2" fill="none" stroke="#00A08A" stroke-width="2" opacity="0">
+<animate attributeName="rx" values="22;70;70" keyTimes="0;0.18;1" dur="10s" begin="5.00s" repeatCount="indefinite"/>
+<animate attributeName="ry" values="8;24;24" keyTimes="0;0.18;1" dur="10s" begin="5.00s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0;0" keyTimes="0;0.18;1" dur="10s" begin="5.00s" repeatCount="indefinite"/></ellipse>
+<g transform="translate(0 -6)"><polygon points="-32.0,0 0,15.0 0,29.0 -32.0,14" fill="#00907c"/><polygon points="0,15.0 32.0,0 32.0,14 0,29.0" fill="#005045"/><polygon points="0,-15.0 32.0,0 0,15.0 -32.0,0" fill="#40b8a7" stroke="#fff" stroke-opacity="0.35"/></g>
+<g transform="translate(0 -62)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.6s" begin="-1.4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+<circle r="27" fill="#0b0a1a" stroke="#00A08A" stroke-width="2"/>
+<circle r="27" fill="#00A08A" opacity="0.12"/>
+<rect x="-9" y="-15" width="3" height="30" rx="1" fill="#26ae9c"/><rect x="-15" y="-9" width="30" height="3" rx="1" fill="#26ae9c"/><rect x="-2" y="-15" width="3" height="30" rx="1" fill="#26ae9c"/><rect x="-15" y="-2" width="30" height="3" rx="1" fill="#26ae9c"/><rect x="5" y="-15" width="3" height="30" rx="1" fill="#26ae9c"/><rect x="-15" y="5" width="30" height="3" rx="1" fill="#26ae9c"/><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#0b0a1a" stroke="#26ae9c" stroke-width="2"/><rect x="-4" y="-4" width="8" height="8" fill="#26ae9c"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/></rect>
+<line x1="0" y1="27" x2="0" y2="44" stroke="#00A08A" stroke-width="1.5" stroke-dasharray="2 3"/></g></g>
+<text y="56" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Locomar</text>
+
+<text y="76" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#4cbcad">teknoloji</text>
+</g>
+<g transform="translate(825 290)">
+<ellipse rx="22" ry="8" cy="2" fill="none" stroke="#FF6F00" stroke-width="2" opacity="0">
+<animate attributeName="rx" values="22;70;70" keyTimes="0;0.18;1" dur="10s" begin="7.50s" repeatCount="indefinite"/>
+<animate attributeName="ry" values="8;24;24" keyTimes="0;0.18;1" dur="10s" begin="7.50s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0;0" keyTimes="0;0.18;1" dur="10s" begin="7.50s" repeatCount="indefinite"/></ellipse>
+<g transform="translate(0 -6)"><polygon points="-32.0,0 0,15.0 0,29.0 -32.0,14" fill="#e66400"/><polygon points="0,15.0 32.0,0 32.0,14 0,29.0" fill="#803800"/><polygon points="0,-15.0 32.0,0 0,15.0 -32.0,0" fill="#ff9340" stroke="#fff" stroke-opacity="0.35"/></g>
+<g transform="translate(0 -62)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.6s" begin="-2.1s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+<circle r="27" fill="#0b0a1a" stroke="#FF6F00" stroke-width="2"/>
+<circle r="27" fill="#FF6F00" opacity="0.12"/>
+<path d="M0 -14L12 -9L12 0Q12 10 0 15Q-12 10 -12 0L-12 -9Z" fill="#ff8526"/><path d="M-5 0L-1 4L6 -4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="20" stroke-dashoffset="20"><animate attributeName="stroke-dashoffset" values="20;0;0;20" keyTimes="0;0.3;0.8;1" dur="2.5s" repeatCount="indefinite"/></path>
+<line x1="0" y1="27" x2="0" y2="44" stroke="#FF6F00" stroke-width="1.5" stroke-dasharray="2 3"/></g></g>
+<text y="56" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Bi' Tıkla</text>
+<text y="74" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">Sigorta</text>
+<text y="94" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#ff9a4c">bilgi teknolojileri</text>
+</g>
+<g transform="translate(1050 240)">
+<ellipse rx="22" ry="8" cy="2" fill="none" stroke="#1E6FD9" stroke-width="2" opacity="0">
+<animate attributeName="rx" values="22;70;70" keyTimes="0;0.18;1" dur="10s" begin="10.00s" repeatCount="indefinite"/>
+<animate attributeName="ry" values="8;24;24" keyTimes="0;0.18;1" dur="10s" begin="10.00s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0;0" keyTimes="0;0.18;1" dur="10s" begin="10.00s" repeatCount="indefinite"/></ellipse>
+<g transform="translate(0 -6)"><polygon points="-32.0,0 0,15.0 0,29.0 -32.0,14" fill="#1b64c3"/><polygon points="0,15.0 32.0,0 32.0,14 0,29.0" fill="#0f386c"/><polygon points="0,-15.0 32.0,0 0,15.0 -32.0,0" fill="#5693e2" stroke="#fff" stroke-opacity="0.35"/></g>
+<g transform="translate(0 -62)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.6s" begin="-2.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+<circle r="27" fill="#0b0a1a" stroke="#1E6FD9" stroke-width="2"/>
+<circle r="27" fill="#1E6FD9" opacity="0.12"/>
+<rect x="-12" y="2" width="6" height="10" rx="1.5" fill="#4085df"><animate attributeName="height" values="2;10;10;2" keyTimes="0;0.35;0.85;1" dur="3s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="y" values="10;2;2;10" keyTimes="0;0.35;0.85;1" dur="3s" begin="0.0s" repeatCount="indefinite"/></rect><rect x="-3" y="-5" width="6" height="17" rx="1.5" fill="#4085df"><animate attributeName="height" values="2;17;17;2" keyTimes="0;0.35;0.85;1" dur="3s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="y" values="10;-5;-5;10" keyTimes="0;0.35;0.85;1" dur="3s" begin="0.2s" repeatCount="indefinite"/></rect><rect x="6" y="-12" width="6" height="24" rx="1.5" fill="#4085df"><animate attributeName="height" values="2;24;24;2" keyTimes="0;0.35;0.85;1" dur="3s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="y" values="10;-12;-12;10" keyTimes="0;0.35;0.85;1" dur="3s" begin="0.4s" repeatCount="indefinite"/></rect><path d="M-14 -8L-4 -12L4 -6L14 -14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="0" y1="27" x2="0" y2="44" stroke="#1E6FD9" stroke-width="1.5" stroke-dasharray="2 3"/></g></g>
+<text y="56" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">DenizBank</text>
+
+<text y="76" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#629ae4">finans</text>
+</g>
+<g><circle r="16" fill="url(#jr-glow)"/><circle r="5" fill="#fff"/>
+<animateMotion dur="10s" repeatCount="indefinite" path="M150 240C262.5 240 262.5 290 375 290C487.5 290 487.5 240 600 240C712.5 240 712.5 290 825 290C937.5 290 937.5 240 1050 240"/></g>
+<text x="56" y="60" font-family="'Cascadia Code', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#22D3EE" letter-spacing="1">// staj_yolculugu</text>
+<text x="60.5" y="108.5" fill="#0d0624" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" text-anchor="start" letter-spacing="0">Kurumsal Deneyim</text>
+<text x="59.6" y="107.6" fill="#160b39" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" text-anchor="start" letter-spacing="0">Kurumsal Deneyim</text>
+<text x="58.7" y="106.7" fill="#1f0f4f" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" text-anchor="start" letter-spacing="0">Kurumsal Deneyim</text>
+<text x="57.8" y="105.8" fill="#291464" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" text-anchor="start" letter-spacing="0">Kurumsal Deneyim</text>
+<text x="56.9" y="104.9" fill="#32187a" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" text-anchor="start" letter-spacing="0">Kurumsal Deneyim</text>
+<text x="56" y="104" fill="url(#jr-tg)" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" text-anchor="start" letter-spacing="0" >Kurumsal Deneyim</text>
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="458.5" rx="22" fill="none" stroke="url(#jr-bar)" stroke-opacity="0.55" stroke-width="1.5"/>
+</svg>

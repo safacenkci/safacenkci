@@ -332,7 +332,7 @@ def tech_stack():
     cols, rows = 4, 3
     s = 92  # karo boyu (px)
     c30, s30 = math.cos(math.pi / 6), math.sin(math.pi / 6)
-    ox, oy = 860, 140
+    ox, oy = 640, 150
 
     def P(x, y, z):
         return (ox + (x - y) * s * c30, oy + (x + y) * s * s30 - z * s)
@@ -413,24 +413,6 @@ def tech_stack():
             f'<animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="{begin:.1f}s" repeatCount="indefinite"/>'
             f'</circle></g>')
 
-    categories = [
-        ("Frontend", "Angular · React · TypeScript · HTML5 · CSS3", RED),
-        ("Backend", ".NET · C#", VIOLET),
-        ("Mobil", "React Native · Flutter · Dart", SKY),
-        ("Veri &amp; Araçlar", "PostgreSQL · Git · GitHub · VS Code", "#F59E0B"),
-    ]
-    cat_svg = []
-    for k, (title, items, col) in enumerate(categories):
-        y = 250 + k * 58
-        cat_svg.append(
-            f'<g transform="translate(72 {y})">'
-            f'<polygon points="0,6 9,1 18,6 9,11" fill="{shade(col, 0.3)}"/>'
-            f'<polygon points="0,6 9,11 9,22 0,17" fill="{col}"/>'
-            f'<polygon points="9,11 18,6 18,17 9,22" fill="{shade(col, -0.45)}"/>'
-            f'<text x="32" y="12" font-family="{FONT}" font-size="17" font-weight="700" fill="#F1F5F9">{title}</text>'
-            f'<text x="32" y="33" font-family="{MONO}" font-size="13.5" fill="#94A3B8">{items}</text>'
-            f'</g>')
-
     title_grad = shimmer_gradient("ts-grad", [(0, "#FFFFFF"), (0.5, "#C4B5FD"), (1, "#9BE7FF")], 7)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Teknoloji yığını: Angular, React, TypeScript, HTML5, CSS3, .NET, C#, React Native, Flutter, Dart, PostgreSQL, Git">
 <defs>
@@ -447,13 +429,12 @@ def tech_stack():
 <g clip-path="url(#tframe)">
 <rect width="{W}" height="{H}" fill="url(#tbg)"/>
 {stars(W, H, 45, 11)}
-<ellipse cx="860" cy="330" rx="420" ry="230" fill="url(#tglow)"/>
+<ellipse cx="660" cy="320" rx="460" ry="220" fill="url(#tglow)"/>
 {"".join(out)}
 {"".join(sparks)}
-<text x="72" y="92" font-family="{MONO}" font-size="16" fill="{CYAN}" letter-spacing="1">// tech_stack</text>
-{extruded_text("Teknoloji", 72, 152, 54, 7, "url(#ts-grad)", "#3b1d8f", "#0d0624")}
-{extruded_text("Yığınım", 72, 210, 54, 7, "url(#ts-grad)", "#3b1d8f", "#0d0624")}
-{"".join(cat_svg)}
+<text x="72" y="84" font-family="{MONO}" font-size="16" fill="{CYAN}" letter-spacing="1">// tech_stack</text>
+{extruded_text("Teknoloji", 72, 140, 46, 6, "url(#ts-grad)", "#3b1d8f", "#0d0624")}
+{extruded_text("Yığınım", 72, 190, 46, 6, "url(#ts-grad)", "#3b1d8f", "#0d0624")}
 </g>
 <rect x="0.75" y="0.75" width="{W - 1.5}" height="{H - 1.5}" rx="22" fill="none" stroke="url(#tbar)" stroke-opacity="0.55" stroke-width="1.5"/>
 </svg>
@@ -489,7 +470,21 @@ def footer():
 
 
 if __name__ == "__main__":
-    for name, fn in (("header.svg", header), ("tech-stack.svg", tech_stack), ("footer.svg", footer)):
+    import scenes as sc
+
+    jobs = (
+        ("header.svg", header),
+        ("about.svg", sc.about),
+        ("tech-stack.svg", tech_stack),
+        ("journey.svg", sc.journey),
+        ("universe.svg", sc.universe),
+        ("title-contrib.svg", lambda: sc.section_title("// katki_sehri", "Katkı Şehrim", "tc")),
+        ("btn-linkedin.svg", lambda: sc.button("LinkedIn", "#0A66C2", sc.GLYPH_IN, "bl")),
+        ("btn-mail.svg", lambda: sc.button("E-posta", "#DD0031", sc.GLYPH_MAIL, "bm")),
+        ("btn-weblance.svg", lambda: sc.button("Weblance", "#512BD4", sc.GLYPH_GLOBE, "bw")),
+        ("footer.svg", footer),
+    )
+    for name, fn in jobs:
         data = fn()
         (OUT / name).write_text(data, encoding="utf-8")
         print(f"{name}: {len(data.encode()) / 1024:.0f} KB")

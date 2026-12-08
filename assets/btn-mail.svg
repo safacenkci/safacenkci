@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="92" viewBox="0 0 300 92" role="img" aria-label="E-posta">
+<defs>
+<linearGradient id="bm-f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e32e56"/><stop offset="1" stop-color="#b10027"/></linearGradient>
+<linearGradient id="bm-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="bm-c"><rect x="10" y="8" width="280" height="62" rx="31"/></clipPath>
+</defs>
+<ellipse cx="150.0" cy="84" rx="120.0" ry="6" fill="#000" opacity="0.35"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0;0 0" keyTimes="0;0.06;0.12;1" dur="4s" repeatCount="indefinite"/>
+<rect x="10" y="18" width="280" height="62" rx="31" fill="#630016"/>
+<rect x="10" y="8" width="280" height="62" rx="31" fill="url(#bm-f)" stroke="#fff" stroke-opacity="0.35"/>
+<g clip-path="url(#bm-c)"><rect x="-120" y="0" width="80" height="90" fill="url(#bm-s)" transform="skewX(-20)">
+<animate attributeName="x" values="-120;-120;360" keyTimes="0;0.55;1" dur="4s" repeatCount="indefinite"/></rect></g>
+<circle cx="52" cy="39" r="22" fill="#fff" fill-opacity="0.16"/>
+<g transform="translate(52 39)"><rect x="-13" y="-9" width="26" height="18" rx="3" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M-12 -7L0 3L12 -7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></g>
+<text x="172.0" y="46" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#fff">E-posta</text>
+</g>
+</svg>
