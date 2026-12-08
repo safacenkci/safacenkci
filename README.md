@@ -1,33 +1,43 @@
-<!-- Tüm görseller assets/generator/build.py ile üretilir: python assets/generator/build.py -->
-
-<a href="https://github.com/safacenkci"><img width="100%" src="./assets/header.svg" alt="Safa Rahman Cenkci — Yazılım Mühendisi · Girişimci · Teknoloji Lideri"/></a>
-
-<img width="100%" src="./assets/about.svg" alt="Kısaca ben: Yazılım Mühendisliği (Aksaray Üni, 3. sınıf) · Weblance kurucusu · Teknofest / Gürman İnovasyon · topluluk başkanı"/>
-
-<img width="100%" src="./assets/tech-stack.svg" alt="Teknoloji yığını: Angular, React, TypeScript, HTML5, CSS3, .NET, C#, React Native, Flutter, Dart, PostgreSQL, Git"/>
-
-<img width="100%" src="./assets/journey.svg" alt="Kurumsal deneyim: Brisa Bridgestone Sabancı, Social Office, Locomar, Bi' Tıkla Sigorta, DenizBank"/>
-
-<img width="100%" src="./assets/universe.svg" alt="Roller ve gönüllülük: Teknoloji Atölyesi başkanı, Weblance kurucusu, Gürman İnovasyon, PythianGo, Etkin Kampüs, T3 Vakfı, Ahbap"/>
-
-<img width="100%" src="./assets/title-contrib.svg" alt="Katkı Şehrim"/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-gitblock.svg"/>
-  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D katkı takvimi"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="./dist/github-snake.svg"/>
-  <img width="100%" src="./dist/github-snake-dark.svg" alt="Katkı yılanı"/>
-</picture>
+<!-- Paneller generator/build.py ile her gün GitHub verisinden üretilir ve output dalından sunulur. -->
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/safarahmancenkci/"><img width="250" src="./assets/btn-linkedin.svg" alt="LinkedIn"/></a>
-  <a href="mailto:safacenkci@gmail.com"><img width="250" src="./assets/btn-mail.svg" alt="E-posta"/></a>
-  <a href="https://weblance.tech"><img width="250" src="./assets/btn-weblance.svg" alt="Weblance"/></a>
+  <img src="https://raw.githubusercontent.com/safacenkci/safacenkci/output/hero.svg" width="100%" alt="Safa Rahman Cenkci — Yazılım Mühendisi ve Girişimci"/>
 </p>
 
-<img width="100%" src="./assets/footer.svg" alt="Teknolojiyle değer üretmeye devam"/>
+<p align="center">
+Aksaray Üniversitesi'nde <b>Yazılım Mühendisliği</b> okuyorum ve <b>Weblance</b>'ın kurucusuyum.<br/>
+Web, mobil ve otomasyon üzerine ürünler geliştiriyorum.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/safarahmancenkci/"><img src="https://raw.githubusercontent.com/safacenkci/safacenkci/output/btn-linkedin.svg" height="56" alt="LinkedIn: Safa Rahman Cenkci"/></a>
+  <a href="mailto:safacenkci@gmail.com"><img src="https://raw.githubusercontent.com/safacenkci/safacenkci/output/btn-email.svg" height="56" alt="E-posta: safacenkci@gmail.com"/></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/safacenkci/safacenkci/output/stats.svg" width="100%" alt="GitHub istatistikleri"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/safacenkci/safacenkci/output/city.svg" width="100%" alt="Katkı şehri: son 12 ayın her günü için bir 3D kule"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/safacenkci/safacenkci/output/languages.svg" width="100%" alt="En çok kullanılan diller"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/safacenkci/safacenkci/output/stack.svg" width="100%" alt="Teknolojiler"/>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/safacenkci/safacenkci/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/safacenkci/safacenkci/output/snake.svg"/>
+    <img src="https://raw.githubusercontent.com/safacenkci/safacenkci/output/snake-dark.svg" width="100%" alt="Katkı yılanı"/>
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/safacenkci/safacenkci/output/footer.svg" width="100%" alt="Teknolojiyle değer üretmeye devam."/>
+</p>

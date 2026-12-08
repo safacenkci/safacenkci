@@ -1,0 +1,46 @@
+name: Profil panelleri
+
+# Panelleri GitHub verisiyle yeniden üretir ve "output" dalına yayımlar.
+on:
+  schedule:
+    - cron: "0 21 * * *" # her gün 00:00 (TR)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["generator/**", ".github/workflows/profile.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Panelleri üret
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 generator/build.py --out dist --user "${{ github.repository_owner }}"
+
+      - name: Katkı yılanı
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#8b5cf6&color_dots=#ebedf0,#ddd6fe,#a78bfa,#7c3aed,#4c1d95
+            dist/snake-dark.svg?palette=github-dark&color_snake=#22d3ee&color_dots=#151b29,#3730a3,#6d28d9,#a78bfa,#67e8f9
+
+      - name: output dalına yayımla
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
