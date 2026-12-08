@@ -1,0 +1,47 @@
+name: Profil 3D Grafikleri
+
+# 3D katkı takvimi ve yılan animasyonunu her gün yeniden üretir.
+on:
+  schedule:
+    - cron: "0 21 * * *" # her gün 00:00 (TR)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile-3d.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-3d
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: 3D katkı takvimi
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Katkı yılanı
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#DD0031&color_dots=#161b22,#2a1c66,#512BD4,#8b5cf6,#c4b5fd
+
+      - name: Commit & push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib dist
+          if git commit -m "chore: 3D profil grafiklerini güncelle"; then
+            git pull --rebase
+            git push
+          fi

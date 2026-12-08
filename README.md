@@ -1,21 +1,20 @@
-<!-- ====================== HEADER ====================== -->
+<!-- ====================== HEADER (3D) ====================== -->
 <a href="https://github.com/safacenkci">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,50:DD0031,100:02569B&height=200&section=header&text=Safa%20Rahman%20Cenkci&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Yaz%C4%B1l%C4%B1m%20M%C3%BChendisi%20%7C%20Giri%C5%9Fimci%20%7C%20Teknoloji%20Lideri&descSize=18&descAlignY=58&animation=fadeIn" alt="header"/>
+  <img width="100%" src="./assets/header.svg" alt="Safa Rahman Cenkci — Yazılım Mühendisi · Girişimci · Teknoloji Lideri"/>
 </a>
 
 <div align="center">
 
-<!-- Typing animation -->
 <a href="https://github.com/safacenkci">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=DD0031&center=true&vCenter=true&width=600&lines=Aksaray+%C3%9Cniversitesi+Yaz%C4%B1l%C4%B1m+M%C3%BChendisli%C4%9Fi;Weblance+Kurucusu+%F0%9F%9A%80;Teknofest+Yaz%C4%B1l%C4%B1m+Tak%C4%B1m%C4%B1+%2F+G%C3%BCrman+%C4%B0novasyon;Teknolojiyle+De%C4%9Fer+%C3%9Cretiyorum+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&lines=Aksaray+%C3%9Cniversitesi+%E2%80%94+Yaz%C4%B1l%C4%B1m+M%C3%BChendisli%C4%9Fi;Weblance+Kurucusu+%F0%9F%9A%80;Teknofest+%C2%B7+G%C3%BCrman+%C4%B0novasyon+Yaz%C4%B1l%C4%B1m+Ekibi;Teknolojiyle+De%C4%9Fer+%C3%9Cretiyorum+%E2%9C%A8" alt="Typing SVG"/>
 </a>
 
-<!-- Profile views & badges -->
-<img src="https://komarev.com/ghpvc/?username=safacenkci&label=Profil%20G%C3%B6r%C3%BCnt%C3%BClenme&color=512BD4&style=flat" alt="profile views" />
-&nbsp;
-<a href="mailto:safacenkci@gmail.com">
-  <img src="https://img.shields.io/badge/%C4%B0leti%C5%9Fim-safacenkci@gmail.com-DD0031?style=flat&logo=gmail&logoColor=white" alt="email"/>
-</a>
+<br/>
+
+<a href="https://www.linkedin.com/in/safarahmancenkci/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://weblance.tech"><img src="https://img.shields.io/badge/Weblance-512BD4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Weblance"/></a>
+<a href="mailto:safacenkci@gmail.com"><img src="https://img.shields.io/badge/E--posta-DD0031?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta"/></a>
+<img src="https://komarev.com/ghpvc/?username=safacenkci&label=G%C3%96R%C3%9CNT%C3%9CLENME&color=02569B&style=for-the-badge" alt="profil görüntülenme"/>
 
 </div>
 
@@ -24,44 +23,69 @@
 <!-- ====================== HAKKIMDA ====================== -->
 ## 👋 Merhaba, Ben Safa
 
-```typescript
-const safa = {
-  rol: ["Yazılım Mühendisi Adayı", "Girişimci", "Teknoloji Lideri"],
-  universite: "Aksaray Üniversitesi — Yazılım Mühendisliği (3. Sınıf)",
-  girisim: "Weblance — Kurucu",
-  takim: "Gürman İnovasyon — Teknofest Yazılım Süreçleri",
-  odak: ["Web Çözümleri", "Mobil Uygulamalar", "Otomasyon Sistemleri"],
-  felsefe: "Teknolojiyle değer yaratmak, öğrenmek ve üretmek 🚀",
-};
-```
+<table>
+<tr>
+<td width="58%" valign="top">
 
-Merhabalar, ben **Safa Rahman Cenkci**. Aksaray Üniversitesi Yazılım Mühendisliği 3. sınıf öğrencisiyim. Teknolojiye olan tutkumu yazılım mühendisliği becerilerimle birleştirerek **yenilikçi çözümler üreten bir girişimci ve teknoloji lideriyim.**
+Aksaray Üniversitesi **Yazılım Mühendisliği** 3. sınıf öğrencisiyim. Teknolojiye olan tutkumu mühendislik becerilerimle birleştirerek **yenilikçi çözümler üreten bir girişimci ve teknoloji lideriyim.**
 
-🔹 **Gürman İnovasyon** ekibinde **Teknofest** projesinin yazılım süreçlerinde aktif rol alarak mühendislik yeteneklerimi geliştiriyorum.
-🔹 Kurucusu olduğum **Weblance** ile dijital dünyada profesyonel web çözümleri sunuyorum.
-🔹 Kariyerim boyunca yalnızca teknik alanda değil, **topluluk yönetimi ve liderlik** alanlarında da önemli sorumluluklar üstlendim.
+- 🚀 **Gürman İnovasyon** ekibinde **Teknofest** projesinin yazılım süreçlerinde aktif rol alıyorum.
+- 💼 Kurucusu olduğum **Weblance** ile profesyonel web çözümleri sunuyorum.
+- 👑 Teknik alanın yanında **topluluk yönetimi ve liderlik** sorumlulukları üstleniyorum.
+- 🌱 Web, mobil ve otomasyon sistemleri üzerine üretmeye devam ediyorum.
 
 > Teknolojiyle değer yaratmaya, öğrenmeye ve yeni projelerde yer almaya her zaman açığım.
 
+</td>
+<td width="42%" valign="top">
+
+```typescript
+const safa = {
+  rol: ["Yazılım Mühendisi Adayı",
+        "Girişimci",
+        "Teknoloji Lideri"],
+  okul: "Aksaray Üni. — YM (3. sınıf)",
+  girisim: "Weblance — Kurucu",
+  takim: "Gürman İnovasyon · Teknofest",
+  odak: ["Web", "Mobil", "Otomasyon"],
+  felsefe: "Öğren, üret, değer kat 🚀",
+};
+```
+
+</td>
+</tr>
+</table>
+
+<!-- ====================== TEKNOLOJI (3D) ====================== -->
+## 🧊 Teknoloji Yığınım
+
+<div align="center">
+  <img width="100%" src="./assets/tech-stack.svg" alt="3D teknoloji yığını"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=angular,react,ts,html,css,dotnet,cs,flutter,dart,postgres,git,github,visualstudio,vscode&perline=14" alt="Yetenek ikonları"/>
+</div>
+
 <br/>
 
-<!-- ====================== ROLLER & LIDERLIK ====================== -->
+<!-- ====================== ROLLER ====================== -->
 ## 🧭 Roller & Liderlik
 
-| Rol | Kurum / Platform |
-|-----|------------------|
-| 👑 **Başkan** | Teknoloji Atölyesi Topluluğu — *etkinlik organizasyonu & marka bilinirliği* |
-| 🎓 **Kampüs Temsilcisi** | PythianGo |
-| 🎓 **Kampüs Temsilcisi** | Etkin Kampüs |
-| 🚀 **Yazılım Ekibi** | Gürman İnovasyon — Teknofest |
-| 💼 **Kurucu** | Weblance — Profesyonel Web Çözümleri |
+<div align="center">
 
-<br/>
+| | Rol | Kurum / Platform |
+|:-:|:--|:--|
+| 👑 | **Başkan** | Teknoloji Atölyesi Topluluğu — *etkinlik organizasyonu & marka bilinirliği* |
+| 💼 | **Kurucu** | Weblance — *profesyonel web çözümleri* |
+| 🚀 | **Yazılım Ekibi** | Gürman İnovasyon — *Teknofest* |
+| 🎓 | **Kampüs Temsilcisi** | PythianGo |
+| 🎓 | **Kampüs Temsilcisi** | Etkin Kampüs |
+
+</div>
 
 <!-- ====================== DENEYIM ====================== -->
-## 💼 Staj & Kurumsal Deneyim
+## 🏢 Staj & Kurumsal Deneyim
 
-Kurumsal firmalarda edindiğim staj deneyimleri sayesinde **otomasyon sistemleri, bilgi teknolojileri ve finans** sektörlerine dair geniş bir vizyon kazandım.
+Kurumsal staj deneyimlerim sayesinde **otomasyon sistemleri, bilgi teknolojileri ve finans** sektörlerine dair geniş bir vizyon kazandım.
 
 <div align="center">
 
@@ -73,75 +97,49 @@ Kurumsal firmalarda edindiğim staj deneyimleri sayesinde **otomasyon sistemleri
 
 </div>
 
-<br/>
-
-<!-- ====================== GONULLULUK ====================== -->
-## 🤝 Gönüllülük & Toplumsal Fayda
-
-Gönüllü çalışmalarım, toplumsal fayda yaratma konusundaki kararlılığımı pekiştirdi.
+## 🤝 Gönüllülük
 
 <div align="center">
 
-![T3 Vakfı](https://img.shields.io/badge/T3%20Vakf%C4%B1-Gön%C3%BCll%C3%BC-C8102E?style=for-the-badge)
-![Ahbap](https://img.shields.io/badge/Ahbap-Gön%C3%BCll%C3%BC-F9A825?style=for-the-badge)
+![T3 Vakfı](https://img.shields.io/badge/T3%20Vakf%C4%B1-G%C3%B6n%C3%BCll%C3%BC-C8102E?style=for-the-badge)
+![Ahbap](https://img.shields.io/badge/Ahbap-G%C3%B6n%C3%BCll%C3%BC-F9A825?style=for-the-badge)
 
 </div>
 
 <br/>
 
-<!-- ====================== TEKNOLOJI YIGINI ====================== -->
-## 🛠️ Teknoloji Yığınım
-
-**Ağırlıklı kullandığım teknolojiler:**
+<!-- ====================== 3D KATKI ====================== -->
+## 🌆 3D Katkı Şehrim
 
 <div align="center">
 
-### Frontend
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Backend
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-
-### Mobil
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-### Veritabanı & Araçlar
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-gitblock.svg"/>
+  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D katkı takvimi"/>
+</picture>
 
 </div>
 
-<br/>
-
-<!-- ====================== GITHUB ISTATISTIKLERI ====================== -->
+<!-- ====================== ISTATISTIKLER ====================== -->
 ## 📊 GitHub İstatistiklerim
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=safacenkci&show_icons=true&theme=react&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=DD0031&icon_color=512BD4" alt="github stats"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=safacenkci&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=DD0031&langs_count=8" alt="top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=safacenkci&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0B0A1A&title_color=A78BFA&icon_color=FF4D8D&text_color=CBD5E1&border_radius=16" alt="GitHub istatistikleri"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=safacenkci&layout=compact&hide_border=true&bg_color=0B0A1A&title_color=A78BFA&text_color=CBD5E1&langs_count=8&border_radius=16" alt="En çok kullanılan diller"/>
 
-<br/>
+<img src="https://streak-stats.demolab.com?user=safacenkci&hide_border=true&background=0B0A1A&ring=A78BFA&fire=FF4D8D&currStreakLabel=FF4D8D&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF&border_radius=16&locale=tr" alt="Seri istatistikleri"/>
 
-<img src="https://streak-stats.demolab.com?user=safacenkci&theme=react&hide_border=true&background=0D1117&ring=DD0031&fire=512BD4&currStreakLabel=DD0031" alt="streak stats"/>
+<br/><br/>
 
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=safacenkci&theme=onedark&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="trophies"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./dist/github-snake.svg"/>
+  <img width="100%" src="./dist/github-snake-dark.svg" alt="Katkı yılanı"/>
+</picture>
 
 </div>
-
-<br/>
 
 <!-- ====================== ILETISIM ====================== -->
 ## 📫 İletişim
@@ -150,30 +148,14 @@ Gönüllü çalışmalarım, toplumsal fayda yaratma konusundaki kararlılığı
 
 İş birliği, proje önerileri ve yeni fırsatlar için bana ulaşabilirsiniz!
 
-<a href="mailto:safacenkci@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="gmail"/>
-</a>
-<a href="https://github.com/safacenkci">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="github"/>
-</a>
-<!-- LinkedIn linkini buraya ekleyebilirsin -->
-<a href="https://www.linkedin.com/in/safarahmancenkci/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/>
-</a>
-<!-- Weblance web sitesi linkini buraya ekleyebilirsin -->
-<a href="weblance.tech">
-  <img src="https://img.shields.io/badge/Weblance-Web%20%C3%87%C3%B6z%C3%BCmleri-512BD4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="weblance"/>
-</a>
+<a href="mailto:safacenkci@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<a href="https://www.linkedin.com/in/safarahmancenkci/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/safacenkci"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://weblance.tech"><img src="https://img.shields.io/badge/Weblance-Web%20%C3%87%C3%B6z%C3%BCmleri-512BD4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Weblance"/></a>
 
 </div>
 
 <br/>
 
-<!-- ====================== FOOTER ====================== -->
-<div align="center">
-
-> *"Teknolojiyle değer yaratmaya, öğrenmeye ve yeni projelerde yer almaya her zaman açığım."*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,50:DD0031,100:512BD4&height=120&section=footer" alt="footer"/>
-
-</div>
+<!-- ====================== FOOTER (3D) ====================== -->
+<img width="100%" src="./assets/footer.svg" alt="Teknolojiyle değer üretmeye devam"/>
