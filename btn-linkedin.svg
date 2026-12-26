@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="62" viewBox="0 0 300 62" role="img" aria-label="LinkedIn: Safa Rahman Cenkci"><style>.fu{opacity:0;animation:fu .9s cubic-bezier(.2,.8,.2,1) forwards}@keyframes fu{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.pulse{animation:pulse 2.2s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}</style>
+<defs>
+<linearGradient id="lib" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A66C2" stop-opacity=".9"/><stop offset=".45" stop-color="#1f2738"/><stop offset="1" stop-color="#1f2738"/></linearGradient>
+<linearGradient id="lis" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="lii" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f7dcb"/><stop offset="1" stop-color="#084c92"/></linearGradient>
+<clipPath id="lic"><rect x="1" y="1" width="298" height="56" rx="13"/></clipPath>
+</defs>
+<rect x="1" y="5" width="298" height="56" rx="13" fill="#05070c"/>
+<rect x="1" y="1" width="298" height="56" rx="13" fill="#0f1521"/>
+<g clip-path="url(#lic)"><rect x="-140" y="0" width="120" height="62" fill="url(#lis)" transform="skewX(-18)">
+<animate attributeName="x" values="-140;-140;360" keyTimes="0;.6;1" dur="5s" repeatCount="indefinite"/></rect></g>
+<rect x="1" y="1" width="298" height="56" rx="13" fill="none" stroke="url(#lib)"/>
+<rect x="12" y="10" width="36" height="36" rx="9" fill="#05070c" transform="translate(0 2.5)"/>
+<rect x="12" y="10" width="36" height="36" rx="9" fill="url(#lii)"/>
+<g transform="translate(30 28)"><text x="0" y="7" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="900" fill="#fff">in</text></g>
+<text x="62" y="24" font-family="ui-monospace,'Cascadia Code','SFMono-Regular',Menlo,Consolas,monospace" font-size="10" fill="#8b949e" letter-spacing="1.8">LINKEDIN</text>
+<text x="62" y="43" font-family="'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="650" fill="#e6edf3">Safa Rahman Cenkci</text>
+<path d="M270 33l8 -8m-6 0h6v6" fill="none" stroke="#8b949e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
